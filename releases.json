@@ -1,11 +1,43 @@
 [
   {
+    "tag_name": "v0.1.10",
+    "name": "Flick v0.1.10",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-22T22:21:32Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.10",
+    "body": "## Flick v0.1.10\n\n本版本合入 PR #23（Issues #19/#20/#21）与 PR #24（Issue #22，登记于 `patches.md` **P97**），重点提升更新体验、截屏取景交互、macOS 27.3+ 辅助功能授权引导及界面品牌一致性。\n\n### 更新体验与更新日志（PR #24 / #22）\n- **更新日志弹窗与 What's New**：新增三态 `UpdateReleaseNotesWindow`（可用更新、就绪待重启、升级后一次性 What's New），支持在应用内查看 Markdown 更新日志、跳过当前版本、稍后提醒或一键打开完整 Release 页面。\n- **非阻塞重启提醒**：下载就绪后发送系统通知，并在右上角弹出非激活静态玻璃悬浮卡（`UpdateReminderPanel`，使用 `.glassEffect(.regular)` 避免交互折射模糊）；录制热键、展开 Snippet 或卸载等忙碌态时仍发一次系统通知但不吞掉悬浮卡，待主面板隐藏或短延迟后自动补弹。\n- **菜单栏动态入口**：`MenuBarItem` 根据当前更新状态动态展示检查更新 / 查看更新 / 立即重启以完成更新。\n- **静态清单携带 `body`**：`ReleaseFeed` 与 `update-release-manifest.py` 现支持保留 `body`（16 KB UTF-8 安全截断）与 `html_url` 并兼容旧版 JSON，`releases.json` 首次完整提供更新日志。\n- **Swift 6 严格并发安全**：`SystemUpdateNotificationCenter` 的 `UNUserNotificationCenterDelegate` 回调与键常量均标为 `nonisolated`，提取标量动作后再派发回 `MainActor`。\n\n### 截屏、权限与品牌修复（PR #23 / #19/#20/#21）\n- **截屏可选自身可见窗（#19）**：`CaptureWindowList`、`ScreenCaptureService` 与 `ScreenCapturePicker` 允许在取景时选中可见的 Flick 自有窗口，不再一律过滤。\n- **macOS 27.3+ 辅助功能授权与重启提示（#20）**：补齐 `PostEvent` 权限探测与请求，并在权限引导页及设置页增加重启生效提示与 8 语言文案。\n- **SwiftUI 品牌替换完整化（#21）**：`ForkBrand` 拦截 SwiftUI 与 `AttributedString` 的 bundle 查找路径，确保 UI 字符串产品名一致显示为 Flick。\n\n### 资产与验证\n- CLI 说明：`cli/` 自 `v0.1.9` 未变动，可继续使用 `v0.1.9` Go CLI（已实测与 `Flick.app 0.1.10` 控制面兼容）。\n- 全量单元测试：`3938 tests / 250 suites` 全绿（`./Scripts/fork/test.sh`）。\n- 公证与签名：Developer ID + Hardened Runtime + Timestamp，Apple 公证 ID `b7e8422c-a466-47d3-b00e-7440a3f3baec`（`Accepted`），已装订票据并通过 `verify-signature.sh`、`stapler validate`、`spctl` 与 Ed25519 `.zip.sig` 验签。\n\n### 校验和（SHA-256）\n```text\ncc8ba1f1de4f0be89334d7ebc56e422d1a37fcb0d9c913bb2e141e8c60257d4b  Flick-0.1.10.dmg\n6372a305c53b110619776fb084572b74ec989b99565bd891b64326f9768fc889  Flick-0.1.10.zip\n1d1b50e732c6892252fe382d676b526f6b5cbdad330ddf92d8837836158659f3  Flick-0.1.10.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.10.dmg",
+        "size": 35958866,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.10/Flick-0.1.10.dmg"
+      },
+      {
+        "name": "Flick-0.1.10.zip",
+        "size": 35420380,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.10/Flick-0.1.10.zip"
+      },
+      {
+        "name": "Flick-0.1.10.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.10/Flick-0.1.10.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.10/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.9",
     "name": "Flick v0.1.9",
     "prerelease": false,
     "draft": false,
     "published_at": "2026-12-22T14:11:26Z",
     "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.9",
+    "body": "## Flick v0.1.9\n\n本版本合入 #32 全面巡检报告的 Batch A 与 Batch B 修复（`patches.md` **P96**），涵盖 UDS Bridge/CLI 安全加固、本地回环代理绕过、中文 IME 与光标修复、省电优化与并发可靠性提升。\n\n### 安全与稳定性（Bridge / Go CLI / 文档）\n- **FlickBridgeServer**：事件推送改为独立串行写队列 + 每订阅者有界队列（满/超时踢除慢订阅端，严禁在 MainActor 同步写 FD）；增加并发连接/订阅上限（32/16）、`SO_SNDTIMEO`/`SO_RCVTIMEO`、`heartbeatMs` 非零下限 1000 ms、`acceptLoop` 错误退避；保护非默认已存在父目录权限并在 `unlink` 前探测活跃监听。\n- **FlickBridgeRouter**：`process.kill` 使用 `Int32(exactly:)` 校验防止大 PID 溢出崩溃；`UserDefaults` 监听仅响应白名单快照变化并加 200 ms 防抖。\n- **Go CLI `guard` / `localexec` / `ipc`**：移除 `SanitizeUntrustedContent` 对伪造外层 `<untrusted_content>` 标签的短路绕过并转义大小写无关开闭标签；`execProcessKill` 强制反查真实 OS 进程名校验；修复 `execPortList` `break` 仅跳出 `switch` 导致 `limit` 失效；`execFilesSearch` 单文件错不再 `SkipDir`；`execShellHistory` 尾部 4 MB 限读并扩展秘钥正则；`ipc` 增加 `SetDeadline`、4 MB 行上限与 `SubscribeEventsContext` 取消。\n- **隐私脱敏**：脱敏 `docs/fork/roadmap.md:65` 中个人 Apple Development 邮箱与 Team ID。\n\n### 代理、IME、光标与泄漏修复\n- **回环代理绕过**：`AIEndpointPolicy` 补判 `[::1]` 并统一提供 `makeEphemeralSession(for:)`，覆盖 `AIModelDiscoveryService`、`HTTPAIProvider`、`TranslationHTTP`、`ImageGenerationService`。\n- **IME 组合态保护**：`PalettePanel` Emacs 方向键映射、`RecordingCoordinator` 与 `CaptureCountdown` 本地 `Esc` 监听补判 `isInputMethodComposing`。\n- **光标与白帧**：`NoteTextView` 与 `AnnotationCanvasNSView` 补齐 `cursorUpdate(with:)`，缓存对角缩放 `NSCursor`、`mouseUp` 复位并按脏矩形重绘选中动画；`AnnotationToolbar` 移除切工具强设箭头；`PinnedScreenshotContentView` 设 `layerContentsRedrawPolicy = .never`。\n- **资源泄漏**：`RecordingResultPanel.windowWillClose` 补移 `escMonitor`。\n\n### 省电、帧率与并发可靠性\n- `DevProcesses` 后台预计算拼音索引并缓存最近查询；`ClipboardStore` 消除双重 12 ms 搜索预算并缓存 `pinnedItems`；`ClipboardManager` 睡眠/锁屏暂停轮询并串行化图片编码写盘。\n- `SnippetKeywordListener` 与 `ModifierTapMonitor` 健康/空载态自动退订 1 s `HealthTicker`，接入睡眠/锁屏与 Darwin 通知恢复。\n- `ShelfDragMonitor` 子开关短路；`FileSystemWatcher` 移除 `kFSEventStreamCreateFlagNoDefer`。\n- 并发护栏：`StudioExporter.AudioPipe` 锁 + `queue.sync`、`StudioCameraRecorder` 等 `didFinishRecordingTo` 后停流、`CameraSession` 串行队列 + 代数校验、`ScreenTextCoordinator` progress token、`TranslationCoordinator.applyHistory` 轮转 `currentRunID`、`StudioController.open` 代数取消、`RecordingCoordinator` `.starting` 阶段。\n\n### 验证与资产\n- Swift 单元测试：3928 tests / 249 suites 全绿；Go `vet` / `test -race` 全绿；4 平台零 CGO Go CLI 已同步重编。\n- 公证提交 ID：`689227f5-d2cc-4690-bd10-3657f7709410`（Accepted），已装订票据并通过 `spctl` 与 Ed25519 `.zip.sig` 验签。",
     "assets": [
       {
         "name": "Flick-0.1.9.dmg",
@@ -56,6 +88,7 @@
     "draft": false,
     "published_at": "2026-12-22T13:21:42Z",
     "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.8",
+    "body": "## Flick v0.1.8\n\n### 修复与优化（P95）\n\n- **截屏取景光标闪烁修复（#12）**：融合两路修复优点——`CaptureOverlayView` 启用 `.cursorUpdate` 并重写 `cursorUpdate(with:)` / `resetCursorRects()`，新增 `CaptureOverlayCursor` / `resolveCursor` 区分交互子视图（工具栏保持箭头）与行内标注态；`CaptureOverlayWindow.sendEvent(_:)` 在指针事件后对账兜底（跳过 `.mouseExited` 防多屏互踩）；启动与弹出工具栏时同步刷新光标。\n- **并发与稳定性修复（#13）**：`RegexTesterWindow` 结构化 `@concurrent` 取消传播、`FinderMenuSettings` utility 队列串行写盘防乱序、`DevToolsService` 根切换代次保护、`StudioEditorModel` `teardown()` 释放壁纸缓存。\n- **Onboarding HapiGo 自动检测（#17）**：导入步骤自动调用 `HapiGoSettingsImporter.detectLocal()` 检测本机 HapiGo 数据，支持一键非阻塞导入。\n- **键盘监听独立线程 RunLoop**：`SnippetKeywordListener` 与 `ModifierTapMonitor` 迁移至独立 `.userInteractive` 线程 RunLoop，采用 `Mutex` FIFO 批投递、超时立即恢复、空关键词自动卸载及预小写滚动缓冲。\n- **本地开发测试开箱即用**：Debug 默认 ad-hoc 签名并参数化 `TINYCAST_TEST_HOST_NAME`，新增 `Scripts/fork/test.sh`（默认跳过重像素 `LongScreenshotAccuracyTests`，支持 `--full`）与 `Config/Local.xcconfig.example`；`MCPHTTPTransport`/`MCPOAuthHTTP` loopback 绕过系统代理。\n- **CLI 说明**：`cli/` 无源码改动，继续沿用 `v0.1.7` 多平台二进制（与 `0.1.8` App 完全兼容）。\n\n### 签名与公证\n\n- Developer ID Application 签名（Hardened Runtime + Timestamp），Apple 公证 Accepted（`7b6624de-c6de-4564-882a-b3f5f6f94a80`）\n- `Flick-0.1.8.zip` 附带 Ed25519 签名 `Flick-0.1.8.zip.sig` 与 `SHA256SUMS.txt`",
     "assets": [
       {
         "name": "Flick-0.1.8.dmg",
@@ -86,6 +119,7 @@
     "draft": false,
     "published_at": "2026-12-22T12:48:00Z",
     "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.7",
+    "body": "## Flick v0.1.7\n\n### 新增与改进\n- **Flick 多平台 Go CLI + 3 层分层 MCP Server（P94）**：\n  - 零 CGO 单一二进制，提供 `darwin/arm64`、`darwin/amd64`、`linux/amd64`、`windows/amd64` 压缩包与 `SHA256SUMS.txt`；\n  - 52 工具 / 24 子域单一事实源 Schema（含完整白名单 `settings` 基础设置域：`list`/`get`/`set`/`reset`/`export`/`import`），支持双轨输入（flags + `--json`/`@file`/`-`）、`--fields`、`--format toon|json|md|ndjson`、`--page-all`、`--dry-run`/`--confirm`/`--idempotency-key` 与 `--sanitize` `<untrusted_content>` 隔离；\n  - 3 层分层 stdio MCP Server（`flick mcp --mode meta|domains|full`）与 `<4 KB` 精简 `SKILL.md`。\n- **Flick.app 原生 Unix Domain Socket 控制面（P94）**：\n  - 监听 `~/Library/Application Support/com.reaweflow.launcher/bridge.sock`（目录 `0700`、socket `0600`、`LOCAL_PEERCRED` 同 UID 校验），提供 JSON-RPC 2.0 与 `events.subscribe` 实时 NDJSON 事件流；\n  - 完整暴露系统状态、白名单基础设置（标配 `dry_run` diff 预览）、剪贴板、应用、文件、书签、标签页、项目、Shell 历史、进程/端口安全管理、离线 OCR/翻译、Snippet、窗口与拖放架。\n- **检查更新双源防限流修复（P93）**：\n  - Flick 渠道优先请求静态清单 `raw.githubusercontent.com/reaweflow/flick-releases/main/releases.json`，免受 GitHub 匿名 60 次/小时限流影响，失败时自动回退至 GitHub Releases API 并通过 `os.Logger` 记录具体状态码或错误。\n\n### 签名与公证\n- Developer ID 签名（Hardened Runtime + Timestamp），Apple 公证 `Accepted` 并已完成 DMG/App 票据装订与 Ed25519 更新归档签名（`.zip.sig`）。",
     "assets": [
       {
         "name": "Flick-0.1.7.dmg",
@@ -136,6 +170,7 @@
     "draft": false,
     "published_at": "2026-12-22T09:53:34Z",
     "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.5",
+    "body": "## Flick v0.1.5\n\n### 截屏取景层丝滑重构与拖动白框根治\n- **纯 GPU `CALayer` 渲染管线**：将全屏 even-odd `CAShapeLayer` 暗罩、选区描边与手柄替换为 4 块实心半透明 `CALayer`、2 块轻量描边 `CALayer` 与 8 个 8×8 圆形手柄 `CALayer`，拖拽全程零位图分配、零 CPU 光栅化，禁用所有隐式 CA 动画。\n- **彻底消除拖动白框**：拆除 33 MB 全屏透明标签视图，改为 3 个小号独立透明胶囊视图；放大镜与十字参考线在同一次禁用动作的 `CATransaction` 中同步更新并缓存宽度与本地坐标重绘；拖拽开始时立即隐藏浮动工具栏；恢复窗口 `isOpaque = true` 走 WindowServer 不透明快路径；缓存 `NSCursor` 避免每帧重复切换。\n- **窗口边缘磁吸优化**：仅磁吸前排去重且未被完全遮挡的程序窗口（最多 12 个，容差 5 pt，按住 `⌥` 临时关闭）。\n\n### 主面板进程搜索与安全结束\n- **即时搜索系统进程**：在主面板输入 `kill`、`ps`、`进程`（或运行「结束进程 / Kill Process」命令自动预填 `kill `），展示原生应用图标、PID、CPU% 与物理内存；支持按应用名、进程名、PID 与拼音匹配，正在运行的普通图形应用优先，同组按 CPU% + 内存倒序。\n- **回车与 `⌘K` 动作**：回车正常结束（`NSRunningApplication.terminate()` / `SIGTERM`）并自动刷新列表；`⌘K` 支持强制结束（`SIGKILL`，含确认框）、拷贝 PID、拷贝完整路径、在访达中显示，以及「关闭全部其他应用…」。\n- **严格安全护栏**：自动保护 PID < 100、当前应用自身、其他用户的进程以及 `launchd`、`WindowServer`、`kernel_task`、`loginwindow`、`Finder`、`Dock`、`SystemUIServer`、`coreaudiod`、`tccd` 等关键系统进程。\n\n### 构建与校验\n- Apple Developer ID 签名 + Hardened Runtime + Apple 公证与装订（支持 iCloud 同步与内置自动更新）。\n- `Flick-0.1.5.dmg` SHA-256：`3e8531738c45dcf9fe0649fca65e50d33f6049f05a74b9ba02d8dbd3036abccd`",
     "assets": [
       {
         "name": "Flick-0.1.5.dmg",
@@ -161,6 +196,7 @@
     "draft": false,
     "published_at": "2026-12-22T07:44:19Z",
     "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.4",
+    "body": "## Flick 0.1.4（正式公证版 · 已启用 iCloud 同步与内置检查更新）\n\n已使用 Developer ID Application 签名、嵌入 `Flick Developer ID` 描述文件（启用 CloudKit Production 与推送），并通过 Apple 公证与装订；下载后可直接拖拽安装运行，无需绕过 Gatekeeper。\n\n### 本版新增\n- **内置检查更新（自动与手动）**：启用 Flick 独立公开二进制发布通道（`reaweflow/flick-releases`），主面板与「设置 › 通用 › 自动检查更新」现已生效；支持 Ed25519 归档签名 + Developer ID 双重校验后原地原子更新并重启。\n- 包含 `v0.1.3` 全部能力：iCloud 同步（Production CloudKit）、剪贴板清晰度重构 / 3 套风格 / 6 档位置、全局输入法（IME）兼容、截屏防闪烁与框选丝滑度修复 / 窗口边缘磁吸、HapiGo 设置导出导入与全 App UI 打磨。\n\n### 安装包校验\n- 文件：`Flick-0.1.4.dmg`（34 MB / 35,658,835 字节）\n- SHA-256：`8eee7094e378a04505a65e1d40edbaa270797aaf2d64ac7d35b7ca845a4ec8bb`",
     "assets": [
       {
         "name": "Flick-0.1.4.dmg",
