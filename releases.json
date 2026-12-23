@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.12",
+    "name": "Flick v0.1.12",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-23T08:15:34Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.12",
+    "body": "## Flick v0.1.12\n\n新增「设置 › CLI 与 Agent」，让 AI Agent 快速接入 Flick（PR #27，登记于 `patches.md` **P99**）。\n\n### 接入方法\n1. 打开「设置 › CLI 与 Agent」，开启「允许 CLI 与 Agent 访问」。\n2. 复制「给 AI 的接入提示词」，粘贴给这台 Mac 上的 Agent。\n\n也可以单独复制 Claude Code 命令、Cursor / HappyClaw 用的 MCP 配置，或 `SKILL.md` 全文。\n\n### 变化\n- **内置 `flick` 命令**：随 App 签名、公证和更新，不需要另外安装。\n- **访问开关**：新安装默认关闭，从旧版升级的保持开启。只有以你的 macOS 账户运行的程序能连接，不对网络开放。开关不进备份，也不能通过 CLI 打开。\n- **连接状态**：由内置命令实际请求一次得出。\n- **修复**：同时运行两个实例时，后启动的不再使先启动的失去连接。\n\n### 资产与验证\n- 全量单元测试 3952 项：`FormInputTests`、`ExtensionUIAppKitTests` 和 `MCPOAuthTests` 中的 1 项未通过，与本次改动无关；1 项设置搜索排序问题已修复，相关 87 项重跑全部通过。\n- 开关、连接状态和复制在开发版界面实测；正式产物内的 `flick` 已实测。\n- Developer ID 签名，Apple 公证 ID `525cebb9-67d0-4004-a4b8-0bcf083f2b7d`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n4a54f94ff97f2aeb6425ba43fbaba1ad3c6fff42189b7343c123af2a2d35a681  Flick-0.1.12.dmg\n651bea17386e11fbdf72908fd573615b4fd1f1c78e22f28019b20345e1c802fa  Flick-0.1.12.zip\n419cb19c3a12cbce26dd6f1be88575b2df3ac1142eea30573821a7d5652491a0  Flick-0.1.12.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.12.dmg",
+        "size": 37738599,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.12/Flick-0.1.12.dmg"
+      },
+      {
+        "name": "Flick-0.1.12.zip",
+        "size": 37173534,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.12/Flick-0.1.12.zip"
+      },
+      {
+        "name": "Flick-0.1.12.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.12/Flick-0.1.12.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.12/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.11",
     "name": "Flick v0.1.11",
     "prerelease": false,
