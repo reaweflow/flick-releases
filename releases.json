@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.13",
+    "name": "Flick v0.1.13",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-23T11:44:41Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.13",
+    "body": "## Flick v0.1.13\n\n截图进出不再闪动，检查更新更安静，更新日志可以在应用内看（PR #28、#29，登记于 `patches.md` **P100**、**P101**）。\n\n### 截图\n- **退出时不闪**：截图不再抢走前台，原来的窗口不会先变灰再恢复。\n- **进入时不闪**：鼠标所在的窗口只描边，不再整块变蓝。\n- **光标**：一进入截图就是十字，不用先动鼠标。\n\n### 检查更新\n- **不再出现两个 Flick 图标**：更新窗口不会再让主程序多占一个 Dock 图标。\n- **静默提醒**：发现新版本时直接进通知中心，没有横幅和声音；菜单栏图标会加一个圆点。\n- **更新日志**：可从菜单栏和主面板打开，跨多个版本时合并显示。\n- **关于页**：下载和反馈链接换成 Flick 自己的，保留上游出处。\n\n### 已知问题\n- 截图里「插入图片 › 从文件」的选择面板会被截图层挡住。\n\n### 资产与验证\n- 全量单元测试 3957 项：`ExtensionUIAppKitTests` 中的 1 项和 `MCPOAuthTests` 中的 1 项未通过，均为已登记的测试环境问题。\n- 截图进出用 120fps 逐帧录屏对比确认；未在多显示器和 Retina 屏上测试。\n- Developer ID 签名，Apple 公证 ID `4cde4125-5014-4699-bf3d-9f3d270bd1d5`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n2c6d3e9f84910a8320dddf52aabccb3784cd509b5c4254ae5141082dc5b06c47  Flick-0.1.13.dmg\n11791e6b2c8375861041180388899840ad657c7e674e5dde8a878d76afe5b54f  Flick-0.1.13.zip\n054a7a8494637618454133205c3b8546b4a7d3b6e3a9e596f04c58ff1cfa6d5f  Flick-0.1.13.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.13.dmg",
+        "size": 37739111,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.13/Flick-0.1.13.dmg"
+      },
+      {
+        "name": "Flick-0.1.13.zip",
+        "size": 37181894,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.13/Flick-0.1.13.zip"
+      },
+      {
+        "name": "Flick-0.1.13.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.13/Flick-0.1.13.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.13/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.12",
     "name": "Flick v0.1.12",
     "prerelease": false,
