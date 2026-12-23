@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.11",
+    "name": "Flick v0.1.11",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-23T05:02:31Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.11",
+    "body": "## Flick v0.1.11\n\n本版本合入 PR #26（Issue #25，登记于 `patches.md` **P98**），集中改进屏幕识字的速度、稳定性和准确率。\n\n### 屏幕识字\n- **遵循「识别引擎」设置**：⌥A 识字、截图「识别文字」、截图翻译和识别表格此前固定使用 Apple Vision，现在按设置选择引擎（默认「自动」优先 PaddleOCR，失败或没认出字时改用 Vision）。\n- **表格按行输出**：默认引擎下，表格按行、从左到右输出，相邻的表格行不会再被接成一行。\n- **机器繁忙时不再卡住**：高负载时 PaddleOCR 改用单线程，避免多线程互相等待而停住数秒。\n- **减少等待**：二维码扫描与识字同时进行，去掉多余的预热、人脸检测和 PNG 编码。\n- **密集文字不再直接报错**：放宽识别结果的大小上限；大图的超时上限随尺寸延长，最多 30 秒。\n\n### 已知限制\n- 整屏密集文字和很长的截图仍可能需要 8 秒以上。\n- 密集文字用 PaddleOCR 可能比 Apple Vision 慢；更看重速度时，可在「设置 › 剪贴板 › 文字识别」切换为 Apple Vision。\n\n### 资产与验证\n- 全量单元测试 3943 项：除 `FormInputTests`、`ExtensionUIAppKitTests` 两个依赖图形会话的套件外全部通过；最终代码另重跑识字相关 34 项，全部通过。\n- 正式产物内的识别程序已实测；未逐项实测界面操作。\n- Developer ID 签名，Apple 公证 ID `0839a89f-2e80-4baa-8de6-0e1daed1e9d0`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n29f6dbff572eacf62e190ed94be86b5d0adc44d32c9e800c38e42a71c6e7b7b0  Flick-0.1.11.dmg\n5973175c1b4a05b3b7669e87e606b67c61ab582445a3ae66635571607a176730  Flick-0.1.11.zip\n16f51016393676aedb847f83ec2014ac0fa8c65c7598ee1af745082583f435d0  Flick-0.1.11.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.11.dmg",
+        "size": 35964498,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.11/Flick-0.1.11.dmg"
+      },
+      {
+        "name": "Flick-0.1.11.zip",
+        "size": 35425511,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.11/Flick-0.1.11.zip"
+      },
+      {
+        "name": "Flick-0.1.11.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.11/Flick-0.1.11.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.11/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.10",
     "name": "Flick v0.1.10",
     "prerelease": false,
