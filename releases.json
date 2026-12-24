@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.14",
+    "name": "Flick v0.1.14",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-24T12:29:13Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.14",
+    "body": "## Flick v0.1.14\n\n### 截图\n- 展开 Flick 菜单时，截图快捷键也能响应，先冻结含菜单的画面，再收起菜单，方便框选。\n- 已有选区时，在框外按下鼠标不再闪一下。松开可直接切换到另一个窗口，真正拖动才开始重新框选。\n\n### 菜单栏与用量\n- 菜单栏按搜索、常用工具、更新与偏好、退出分组，展开时显示当前快捷键和可用状态。\n- 在「设置 › 用量」查看按模块汇总的本地统计、52 周热力图、连续使用天数和 10 枚勋章，支持导入 HapiGo 用量数据。\n\n### 性能与测试\n- 优化文件索引、剪贴板和屏幕取词的空闲资源占用，减少后台唤醒。\n- 增加自动化单元测试流程和截图重选回归测试。\n\n### 已知问题\n- 截图里「插入图片 › 从文件」的选择面板会被截图层挡住。\n\n### 资产与验证\n- 本机全量单元测试 3976 项：`FormInputTests` 4 个用例和 `ExtensionUIAppKitTests` 1 个用例未通过，均为已登记的界面像素比对环境问题；其余通过。\n- 截图重选已在单台实体显示器上对比确认；未在多显示器和 Retina 屏上测试。\n- Developer ID 签名，Apple 公证 ID `a9926915-5ecf-4806-907b-c63deeea8a83`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n7c2cc488eced0fc2ac61bcbb01b1744c72068ad858e17d40d644ebfd01bdddfe  Flick-0.1.14.dmg\n0fba86abf43e67c3f2d23a08bc5de5e6d4c94ed6ddcfaa24a39447726dc9b608  Flick-0.1.14.zip\nb56a0ed5c44bcf3d7e8cd1edb1e43f2590629007edc6a9e2be38c861a2f07e68  Flick-0.1.14.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.14.dmg",
+        "size": 37877351,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.14/Flick-0.1.14.dmg"
+      },
+      {
+        "name": "Flick-0.1.14.zip",
+        "size": 37311310,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.14/Flick-0.1.14.zip"
+      },
+      {
+        "name": "Flick-0.1.14.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.14/Flick-0.1.14.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.14/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.13",
     "name": "Flick v0.1.13",
     "prerelease": false,
