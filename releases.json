@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.15",
+    "name": "Flick v0.1.15",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-24T15:13:40Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.15",
+    "body": "## Flick v0.1.15\n\n### 截图\n- 修复「插入图片 › 从文件」的选择面板被截图层挡住：面板现在显示在最前面，鼠标和键盘都能操作。取消或按 Esc 只关闭面板，选区和已有标注都会保留。\n- 没有辅助功能权限时按 Tab 选取界面元素，授权提示不再被截图层挡住：会先退出截图，再引导授权。\n\n### 更新日志\n- 更新日志改在主面板里查看：左侧是版本列表，标出新版本和当前版本，右侧按分组显示内容，可以搜索。\n- 更新、重启、稍后提醒和跳过版本都在这一屏操作。\n- 升级后不再自动弹窗，只在主面板底部显示「新功能」。\n\n### 资产与验证\n- 本机标准全量单元测试 3973 项：`ExtensionUIAppKitTests` 1 个用例未通过，为已登记的界面像素比对环境问题；其余通过。\n- 文件选择面板已在单台实体显示器上用同一测试流程对比修复前后；未在多显示器和 Retina 屏上测试。辅助功能授权的引导未在实机上触发。\n- Developer ID 签名，Apple 公证 ID `96bc0f28-3dcc-498e-a27d-196afe434873`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n4c573f12279fc5c5744c78cd02c929a0a3d47642a79e79d0a6daa5599a9648b3  Flick-0.1.15.dmg\n1d356865894ffd0e0b84416e6d83de64b2682a4cfd15ada1af15505402f651e0  Flick-0.1.15.zip\n5ab796467d4c7a53345bc377bd02d368cd5232917206b9c494dc73d6ca2e55da  Flick-0.1.15.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.15.dmg",
+        "size": 37891175,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.15/Flick-0.1.15.dmg"
+      },
+      {
+        "name": "Flick-0.1.15.zip",
+        "size": 37323241,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.15/Flick-0.1.15.zip"
+      },
+      {
+        "name": "Flick-0.1.15.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.15/Flick-0.1.15.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.15/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.14",
     "name": "Flick v0.1.14",
     "prerelease": false,
