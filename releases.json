@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.17",
+    "name": "Flick v0.1.17",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-25T08:02:22Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.17",
+    "body": "## Flick v0.1.17\n\n### 状态栏与菜单\n- **状态栏图标与菜单对齐**：统一状态栏图标宽度与菜单弹出锚点，不再偏位或溢出碰撞邻近图标；下拉菜单 14 个图标对齐显示，顺带统一笔记、AI 用量与右键菜单图标。\n\n### 截图与长截图\n- **选区工具栏与提示条清晰度**：修复截图选区操作栏与提示胶囊变透明发虚及悬停切换闪烁的问题。\n- **二级面板点击体验**：修复展开标注工具栏、参数面板或快捷键提示时溢出区域点击穿透到底层画布的问题。\n- **长截图预览圆角**：修复长截图预览条四角刺出圆角边框的视觉瑕疵。\n\n### 120Hz 录屏与工作室\n- **高刷播放与画中画同步**：优化 120Hz 播放性能与画中画同步策略，不再出现卡顿、反复跳帧或片尾空转。\n- **高帧率录制与导出稳定性**：修复录屏尾音被截断及 120 fps 单帧静屏导出失败的问题，并按屏幕最高刷新率自动约束帧率与码率。\n\n### 语音听写与快捷指令\n- **原生语音听写可靠性**：修复 macOS 原生语音引擎下载失败或取消后状态卡住、停止听写滞留及连续上屏文本粘连的问题。\n- **快捷指令与聚焦搜索**：修复「快捷指令」默认搜不到 Flick 命令的问题并补齐多语言短语，同时收紧聚焦搜索的快速链接凭据隐私过滤。\n\n### 构建与校验\n- 版本：`v0.1.17`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `11ef8e6f-518d-4e45-9e71-f09770afc812`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\ne0a2f687b034f4cc310174cd9d7e84c26862940c7e82ffdf5e38b5cba4f90002  Flick-0.1.17.dmg\n43763346043b8a1c06f27ddc7ebb5a67941e6ca148cf5d74820c593f0d896b98  Flick-0.1.17.zip\ncc9e70b37b438bb7888a62e559122b493510087755a26e9512ca5b1e2940bbc8  Flick-0.1.17.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.17.dmg",
+        "size": 38127719,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.17/Flick-0.1.17.dmg"
+      },
+      {
+        "name": "Flick-0.1.17.zip",
+        "size": 37560613,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.17/Flick-0.1.17.zip"
+      },
+      {
+        "name": "Flick-0.1.17.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.17/Flick-0.1.17.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.17/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.16",
     "name": "Flick v0.1.16",
     "prerelease": false,
