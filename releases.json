@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.20",
+    "name": "Flick v0.1.20",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-25T20:38:02Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.20",
+    "body": "## Flick v0.1.20\n\n- **修复导出 MP4 无声音**：补齐音频直通格式描述并在封装前等待音轨写完，修复带音轨的录屏经录屏工作室导出 MP4 后音频丢失的问题，同时消除取消导出时的音频并发竞态。\n\n- **彻底解决子进程超时挂死与高并发漏收退出**：脚本片段现在运行在独立进程组并采用非阻塞管道读取，启动前完成退出监听挂载，遇到忽略 `SIGTERM` 的子进程、后台子进程占用输出或高频短脚本并发时，超时、取消与正常退出均能即时准确返回并回收整个进程组。\n\n- **修复取消下载误报失败**：在下载阶段取消更新时不再继续请求签名或误报「更新失败」，并自动清理未完成的临时归档。\n\n- **构建号递增与签名校验加固**：正式版现在自动写入单调递增的构建号（`CFBundleVersion`），并完善内置组件的时间戳签名与 CI 静态门禁校验。\n\n### 构建与校验\n- 版本：`v0.1.20`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `d5038604-27e8-4d49-8691-4abe062e3745`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n363b889b72139e09e32818400b28fdc445f21ee900de0d79acc46a3dfdc8ceb5  Flick-0.1.20.dmg\n7102beb6ceea6bfe67afa74fac97e35954dead8855de167d7baf2881e83d1d0b  Flick-0.1.20.zip\n270f4c3755a0b8c28ff9bd63a30d057a4c02e2ef5d8f8938587b800a36c3cbb1  Flick-0.1.20.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.20.dmg",
+        "size": 38136936,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.20/Flick-0.1.20.dmg"
+      },
+      {
+        "name": "Flick-0.1.20.zip",
+        "size": 37575564,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.20/Flick-0.1.20.zip"
+      },
+      {
+        "name": "Flick-0.1.20.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.20/Flick-0.1.20.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.20/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.18",
     "name": "Flick v0.1.18",
     "prerelease": false,
