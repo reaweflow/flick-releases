@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.21",
+    "name": "Flick v0.1.21",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-25T23:47:56Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.21",
+    "body": "## Flick v0.1.21\n\n- **显式前缀结果置顶与 `kill process` 兼容**：在主面板输入 `kill`、`ps`、`进程`、`ports`、`:端口`、`bm`、`hist`/`history`/`历史`、`tabs`、`sh`、`projects` 等显式工具前缀时，对应结果自动置顶于应用与命令之上；同时兼容 `kill process` 语法直接列出运行中进程。\n\n- **选中文本与剪贴板一键 JSON 动作**：新增 8 条内置命令（美化、压缩、校验报错定位行列、JSON Array ↔ JSONLines 双向转换），支持剪贴板或选中文本一键处理（最高 10 MB，校验失败绝不覆盖原内容，替换失败自动回退剪贴板），并在 `⌘K` 菜单提供全部模式切换。\n\n- **自定义 Chromium 浏览器与只读浏览历史搜索**：原生扩展支持配置自定义 Chromium 浏览器（名称、Bundle ID 与数据路径，同步支持 `.tinycast` 备份恢复），新增 `hist` / `history` / `历史` 只读浏览历史模糊与拼音搜索（覆盖 Safari 与 Chrome 系浏览器，缺权限时提供隐私设置引导）。\n\n- **修复截图文件选择面板被遮罩遮挡**：截图工具栏「插入图片 › 从文件」、美化壁纸选择与保存目录等系统面板现自动抬升至遮罩层之上并跨空间可见，关闭后完整恢复原窗口状态。\n\n### 构建与校验\n- 版本：`v0.1.21`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `dcd899af-6109-45af-a2fa-7956521ada23`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nc4b030e8099cdf86aff2d83ed6804f1b7c71793433830c7ebc71d5ddf7dab2b8  Flick-0.1.21.dmg\n5878358f306cd6431b1f3808994182e618beda26e5b12ec590630615bf155635  Flick-0.1.21.zip\n988bb5c18dcb6eaf902f7e791ac0ef060a7f83ebd7e6c5aa8573859c21c03e29  Flick-0.1.21.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.21.dmg",
+        "size": 38225000,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.21/Flick-0.1.21.dmg"
+      },
+      {
+        "name": "Flick-0.1.21.zip",
+        "size": 37664685,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.21/Flick-0.1.21.zip"
+      },
+      {
+        "name": "Flick-0.1.21.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.21/Flick-0.1.21.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.21/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.20",
     "name": "Flick v0.1.20",
     "prerelease": false,
