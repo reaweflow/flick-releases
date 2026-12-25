@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.18",
+    "name": "Flick v0.1.18",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-25T16:30:20Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.18",
+    "body": "## Flick v0.1.18\n\n### 状态栏\n- **升级后图标消失**：修复从旧版升级后，状态栏上的 Flick 图标可能不显示的问题；笔记、AI 用量、录屏与扩展的状态栏图标同步修复。图标是否显示现在只由 Flick 的设置决定。\n\n### 脚本片段\n- **脚本偶发卡住**：修复系统繁忙时，很快执行完的脚本片段可能一直不返回结果、超时也无法结束的问题。\n\n### 构建与校验\n- 版本：`v0.1.18`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `d812711c-b0f0-498b-ad9e-db4731f40ae2`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n3b12f708e586c9815ca59cd169de8b5ed224a60f8bb13861b4e91d77a5c8f6e2  Flick-0.1.18.dmg\n08ea9b2f039cf60dc2bc1adedf07293cb34bdf4748604390a165829e024bade6  Flick-0.1.18.zip\ne17ca60a9445747aa4eb876886aed2d6501649d6c8930103f4dd99bdd3eb2482  Flick-0.1.18.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.18.dmg",
+        "size": 38127207,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.18/Flick-0.1.18.dmg"
+      },
+      {
+        "name": "Flick-0.1.18.zip",
+        "size": 37560847,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.18/Flick-0.1.18.zip"
+      },
+      {
+        "name": "Flick-0.1.18.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.18/Flick-0.1.18.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.18/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.17",
     "name": "Flick v0.1.17",
     "prerelease": false,
