@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.22",
+    "name": "Flick v0.1.22",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-26T14:09:18Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.22",
+    "body": "## Flick v0.1.22\n\n- **修复偶发按 `⌥E` 截屏无反应**：为 ScreenCaptureKit 取景与抓帧全链路补齐硬超时保护，避免系统服务偶发挂起导致截屏入口锁死；缓存句柄失效或首次瞬态失败自动清缓存重试，系统休眠唤醒与锁屏解锁后自动重置并安全预热缓存，异常时给出清晰提示。\n\n- **优化长图屏幕识字性能**：PaddleOCR 长图切分改为均等高度条带并按核数与内存自适应多进程并行（单条并发落盘），高负载与多进程模式保持单线程避免自旋停顿，同时新增条带接缝去重容错防止压缝丢行，显著缩短密集文字长图的识别耗时并保持原有准确度与表格行序。\n\n### 构建与校验\n- 版本：`v0.1.22`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `dbe13537-90da-4f19-9696-fb74c71de292`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nd1d134cab100e6f2c2777974f84cc1c6e7764687f1a321e92f56b5954b867452  Flick-0.1.22.dmg\n735ca0f2b2ec14c42b78d3bc70250cf393fa6d62cfd8e9c6d20db181dd70cdf4  Flick-0.1.22.zip\ncf4d1b67dab91fbd5ef2667eb423db70d35978b1fcfc43d6c1ace36e7691adec  Flick-0.1.22.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.22.dmg",
+        "size": 38257768,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.22/Flick-0.1.22.dmg"
+      },
+      {
+        "name": "Flick-0.1.22.zip",
+        "size": 37700316,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.22/Flick-0.1.22.zip"
+      },
+      {
+        "name": "Flick-0.1.22.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.22/Flick-0.1.22.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.22/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.21",
     "name": "Flick v0.1.21",
     "prerelease": false,
