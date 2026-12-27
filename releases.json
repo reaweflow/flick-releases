@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.24",
+    "name": "Flick v0.1.24",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-27T05:11:43Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.24",
+    "body": "## Flick v0.1.24\n\n- **上游最新能力与可靠性同步**：同步上游 53 个提交，新增主面板可定制小组件、Compact 模式小组件与音量 HUD 麦克风静音；剪贴板支持 6 位验证码保持纯文本与无 `#` 六位色值识别；优化主面板搜索框焦点防跳动、粘贴定向原应用与密码框兼容、汇率按需拉取，并增强笔记/同步库/备份防丢数据保护及多系统权限体验。\n\n- **剪贴板与浏览器检索大幅提速**：新增剪贴板 1–2 字短查询旁路内存索引（1–2 字中文搜索提速百倍级、不再掉帧），浏览器历史、书签与进程检索及模糊匹配引擎全面接入多语种 UTF-8 零拷贝与位图剪枝（2,000 条多语种历史检索降至 0.2 ms 级，主面板前缀路由亚微秒响应）。\n\n- **OCR 全链路提速与防打字抢占**：修复后台剪贴板 OCR 空闲检测失效，打字期间不再误拉起后台 OCR 抢占系统资源；单条带截图直通免二次落盘与重绘、Vision 交互识字跳过冗余分段框、消除无效预热阻塞、Vision 长图多条带并发提速，并修复常驻进程首请求超时问题。\n\n### 构建与校验\n- 版本：`v0.1.24`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `5f0b2248-04ae-4482-8cf8-d24cc8a7ae2b`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n716b75fe97efb32662bad0da8b472a9eb598d968f8af43057bf8f67b5672cf49  Flick-0.1.24.dmg\n81cff64d4172b0e191276a32367b762fe92516b020ae060d97f0fe215d5c7e77  Flick-0.1.24.zip\n293c4c22aeeda9a9c8a063d902a863ec7f8bd2dd386165567ae23fe0302affc1  Flick-0.1.24.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.24.dmg",
+        "size": 39022205,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.24/Flick-0.1.24.dmg"
+      },
+      {
+        "name": "Flick-0.1.24.zip",
+        "size": 38469855,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.24/Flick-0.1.24.zip"
+      },
+      {
+        "name": "Flick-0.1.24.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.24/Flick-0.1.24.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.24/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.23",
     "name": "Flick v0.1.23",
     "prerelease": false,
