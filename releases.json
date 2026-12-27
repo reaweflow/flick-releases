@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.26",
+    "name": "Flick v0.1.26",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-27T16:52:29Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.26",
+    "body": "## Flick v0.1.26\n\n- **Liquid Glass 视觉重构与全站面板统一**：主面板升级为真实连续圆角原生 Liquid Glass 折射光边，新增标准/清透玻璃切换、0%–100% 遮罩通透度调节与自定义字体；深度打磨统一底栏与悬浮胶囊双风格（无材质断层羽化底栏、中性玻璃选态与无硬边框应用分类网格）；主题工作室支持实时原生预览与 Raycast 主题 JSON 导入；同步统一全站子面板材质与细节，并支持空搜索态按 `↑` 快速回溯命令历史。\n\n- **AI 屏幕感知、原生工具、个人记忆与迷你浮窗**：新增屏幕感知能力，提供本地离线 OCR 隐私轨与视觉识别轨双通道；内置原生 AI 工具集与增强版 AI 预设，新增仅存本地的个人记忆画像；新增光标就地唤出的迷你 AI 浮窗，选中即问、随时处理当前上下文。\n\n- **AI 听写润色与全局划词朗读**：听写支持 AI 智能润色与自定义词汇纠错；新增全局划词朗读，支持系统自然音色与 OpenAI 兼容语音服务，并配备悬浮微控条用于播放、暂停与进度控制。\n\n- **截图全流程增强与独立屏幕取色器**：截屏后新增角落悬浮预览卡，支持直接将 PNG 拖出至其他应用；钉图支持原位二次编辑；新增本地可搜索截图历史库；新增独立屏幕取色器与颜色历史面板，支持 6 种常用色值格式与 WCAG 对比度检查。\n\n- **Flick Focus 专注屏蔽与 Auto Quit 自动退出**：新增 Flick Focus 专注模式，支持应用屏蔽、多浏览器网址屏蔽及番茄钟/倒计时；新增 Auto Quit 自动退出工具，结合智能防误杀规则在应用闲置时安全清理后台进程。\n\n- **双击修饰键、Hyper Key、视觉窗口切换与悬浮便签**：新增双击修饰键触发快捷键与 Hyper Key 可视化键位图；新增带视觉缩略图预览的 `⌥Tab` 窗口切换器；新增支持多窗口置顶显示的悬浮便签。\n\n- **笔记回收站、Script Commands、通讯录、行情与扩展开放**：笔记新增 60 天回收站与多格式导出；新增 Raycast Script Commands 目录监听执行；支持系统通讯录拼音搜索与按需股票行情走势图；正式版全面开放 `.tcext` 扩展通道及配套权限管理。\n\n### 构建与校验\n- 版本：`v0.1.26`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `09ca7895-34bd-4f22-992d-01aeaac60b94`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nf75c3160ef7d224c094bc3dc7bfab1be58c24d13181de35844d7f7fefda4595d  Flick-0.1.26.dmg\n6c9d95a32ec21cb69a0008ca8abf947535c2ab286006b7f0e8b92b08ddbf2bfd  Flick-0.1.26.zip\na19e398813a58940a168d6b0a8c746ad215ecc0fc1d5bf04001e76fa33df6af1  Flick-0.1.26.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.26.dmg",
+        "size": 40899708,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.26/Flick-0.1.26.dmg"
+      },
+      {
+        "name": "Flick-0.1.26.zip",
+        "size": 40328052,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.26/Flick-0.1.26.zip"
+      },
+      {
+        "name": "Flick-0.1.26.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.26/Flick-0.1.26.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.26/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.25",
     "name": "Flick v0.1.25",
     "prerelease": false,
@@ -620,32 +651,6 @@
         "name": "Flick-0.1.5.zip.sig",
         "size": 88,
         "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.5/Flick-0.1.5.zip.sig"
-      }
-    ]
-  },
-  {
-    "tag_name": "v0.1.4",
-    "name": "Flick 0.1.4",
-    "prerelease": false,
-    "draft": false,
-    "published_at": "2026-12-22T07:44:19Z",
-    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.4",
-    "body": "## Flick 0.1.4（正式公证版 · 已启用 iCloud 同步与内置检查更新）\n\n已使用 Developer ID Application 签名、嵌入 `Flick Developer ID` 描述文件（启用 CloudKit Production 与推送），并通过 Apple 公证与装订；下载后可直接拖拽安装运行，无需绕过 Gatekeeper。\n\n### 本版新增\n- **内置检查更新（自动与手动）**：启用 Flick 独立公开二进制发布通道（`reaweflow/flick-releases`），主面板与「设置 › 通用 › 自动检查更新」现已生效；支持 Ed25519 归档签名 + Developer ID 双重校验后原地原子更新并重启。\n- 包含 `v0.1.3` 全部能力：iCloud 同步（Production CloudKit）、剪贴板清晰度重构 / 3 套风格 / 6 档位置、全局输入法（IME）兼容、截屏防闪烁与框选丝滑度修复 / 窗口边缘磁吸、HapiGo 设置导出导入与全 App UI 打磨。\n\n### 安装包校验\n- 文件：`Flick-0.1.4.dmg`（34 MB / 35,658,835 字节）\n- SHA-256：`8eee7094e378a04505a65e1d40edbaa270797aaf2d64ac7d35b7ca845a4ec8bb`",
-    "assets": [
-      {
-        "name": "Flick-0.1.4.dmg",
-        "size": 35658835,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.4/Flick-0.1.4.dmg"
-      },
-      {
-        "name": "Flick-0.1.4.zip",
-        "size": 35114894,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.4/Flick-0.1.4.zip"
-      },
-      {
-        "name": "Flick-0.1.4.zip.sig",
-        "size": 88,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.4/Flick-0.1.4.zip.sig"
       }
     ]
   }
