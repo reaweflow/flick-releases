@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.23",
+    "name": "Flick v0.1.23",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-27T00:13:23Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.23",
+    "body": "## Flick v0.1.23\n\n- **修复全局键盘输入卡顿与修饰键/片段监听开销**：修饰键监听、片段关键词监听、Hyper Key 与 ⌘Esc 全局事件回调全面升级为事件驱动原子无锁快路径，空闲普通打字主线程唤醒降至 0，消除后台事件回调中的系统同步阻塞与锁竞争；同步上游可靠性修复，保留正常工作的修饰键监听并在退出或失去辅助功能权限时安全取消挂起展开与按键重映射。\n\n- **大幅提升主面板连续输入、退格删除与剪贴板/设置搜索流畅度**：消除主面板与剪贴板单帧重复构建列表，引入有界 LRU 查询缓存让连续输入与退格回删瞬时命中；预计算设置与项目搜索候选、缓存本地化标题并在冷启动后台预热拼音表与设置搜索索引。\n\n- **核心匹配引擎零拷贝与无锁化优化**：优化模糊匹配纯 ASCII 零拷贝与非 ASCII 剪枝、拼音匹配 64 位字母位图剪枝与栈上状态表、启动器对齐栈上缓冲及图标缓存无锁读取，全面降低击键延迟与内存分配。\n\n### 构建与校验\n- 版本：`v0.1.23`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `472bcf1e-46a2-4e31-8265-adc3465cd9b1`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\n071838034b4ede96c1fce9d04bef4e752994f5cf55f19dfc463f9b70add25a95  Flick-0.1.23.dmg\n961f2d1bf2b04f0f7f92fb1804aaaf567476da5cfa60c57375bfa6f676b37e7b  Flick-0.1.23.zip\nc85b941434035449efd64fe07068b0af9c578ffbf91af194f63b347cc745cb9b  Flick-0.1.23.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.23.dmg",
+        "size": 38318183,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.23/Flick-0.1.23.dmg"
+      },
+      {
+        "name": "Flick-0.1.23.zip",
+        "size": 37763856,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.23/Flick-0.1.23.zip"
+      },
+      {
+        "name": "Flick-0.1.23.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.23/Flick-0.1.23.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.23/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.22",
     "name": "Flick v0.1.22",
     "prerelease": false,
