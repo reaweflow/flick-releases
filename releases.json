@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.25",
+    "name": "Flick v0.1.25",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-27T11:41:50Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.25",
+    "body": "## Flick v0.1.25\n\n- **启动器视觉焕新、应用分类网格与主题工作室**：大幅提升浅色玻璃压底纯度与选中行对比度，新增默认统一的贯穿底栏（可切回悬浮胶囊）；空搜索态支持按分类浏览已安装应用（⌘G）；新增自定义主题工作室，内置 7 款预设主题、明暗自定义配色与 `.flicktheme` 导入导出。\n\n- **独立浏览器聚合搜索面板（Browser Switcher）**：新增可绑定专属全局快捷键的浏览器切换面板，聚合多浏览器打开标签页、历史记录与书签并支持 `/t`、`/b`、`/h` 快速筛选；引入中英、全拼与首字母混合模糊匹配及行内命中高亮，支持 Chromium 标签组本地只读解析与九色胶囊检索、本地网站图标与浏览器角标，并优化多浏览器批量标签读取、内置 Ego Lite 支持及快速关闭/指定浏览器打开。\n\n- **剪贴板卡片条、紧凑列表与预览全面重构**：重构分层材质、同心圆角与 6 类语义内容模板（色卡自动反色、链接域名胶囊、等宽代码画布、透明图棋盘格、文件舞台与富文本微标），升级来源应用标识、自绘筛选胶囊与统一按键帽底栏。\n\n- **代码语法高亮与可折叠 JSON Tree 查看器**：剪贴板预览支持多语言代码语法高亮，新增可折叠 JSON Tree 查看器（支持树内搜索、JSONPath 与子树复制）；剪贴板 `⌘K` 动作同步支持宽松 JSON（JSONC）、转义 JSON、XML 与 URL 查询参数格式化。\n\n- **CLI / MCP / Skill 截图全链路与分能力权限中心**：打通 CLI、MCP 与 Skill 的窗口枚举、截图、屏幕 OCR、钉图、清洁屏幕与统一搜索能力；在「设置 › CLI 与 Agent」新增 7 组细粒度权限控制（关闭 / 逐次询问 / 允许）、3 套安全预设、截屏提示与自动打码开关及本机操作审计记录（新装默认关闭截屏，权限策略仅存本机）。\n\n### 构建与校验\n- 版本：`v0.1.25`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `2216053d-883f-4ff0-946e-09cdf103b0be`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nc6b13dbad53829adf97f48fe0586355d90848bd4ca3b90c18bf5dd103a16774c  Flick-0.1.25.dmg\nccf9e60061f86bbaa43e1a5167796394904f41f56fd2a207a04edb1029445051  Flick-0.1.25.zip\nb443cabd8b91ef06b8f14baa6d1037d4c1c0a327694dbc0044707cf288077791  Flick-0.1.25.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.25.dmg",
+        "size": 39664764,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.25/Flick-0.1.25.dmg"
+      },
+      {
+        "name": "Flick-0.1.25.zip",
+        "size": 39099063,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.25/Flick-0.1.25.zip"
+      },
+      {
+        "name": "Flick-0.1.25.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.25/Flick-0.1.25.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.25/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.24",
     "name": "Flick v0.1.24",
     "prerelease": false,
