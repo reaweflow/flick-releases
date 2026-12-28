@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.28",
+    "name": "Flick v0.1.28",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-28T05:36:57Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.28",
+    "body": "## Flick v0.1.28\n\n- **窗口可视化网格与交互式文件导航**：新增非激活 Liquid Glass 可视化窗口网格叠加布局（支持鼠标拖选、方向/Shift 扩选与数字预设一键摆放）；新增交互式文件导航模式，在主面板或文件搜索输入 `/`、`~` 或粘贴路径即可直达目录浏览，选中文件夹按 `Tab` 逐层钻入、`Shift+Tab` 退级、`.` 显隐隐藏文件。\n\n- **截图图片覆盖翻译与 Markdown 保结构翻译**：截图翻译新增「图片覆盖模式」，自动聚类排版文本块并采样原图背景色合成高对比译图，支持译图/原图/并排对照与复制/保存/钉图；新增 Markdown 保结构翻译（保护代码块、行内代码、URL 与 frontmatter）及常用语言对快捷预设，并全面统一翻译窗口视觉语言。\n\n- **全局万能动作、LeaderKey 与可视化工作流**：新增全局万能动作（Instant Send）与 File Buffer 多文件暂存队列，一键捕获任意前台选中文本、链接或 Finder 多文件并即时过滤执行 35+ 动作；新增 LeaderKey 层级快捷键序列启动器（Which-Key Liquid Glass 浮层，双向兼容 `LeaderKey.app` 配置）；新增可视化多步自动化工作流引擎（7 类节点、6 套内置模板与 `.flickworkflow.json` 分享导入导出）。\n\n- **本地自主 AI Agent 工作台、Raycast 扩展兼容层与主流应用集成**：新增本地自主 AI Agent 编码工作台（隔离 Git Worktree、路径/命令安全沙箱、多步工具审批循环与实时 Diff/PR 草案）；新增无特权 `@raycast/api` 扩展兼容桥接运行时与本地/商店扩展导入器；新增主流生产力应用本地只读扩展套件（VS Code/Cursor/Windsurf/Xcode/Zed/JetBrains 最近项目、Obsidian/Apple Notes/Bear/Zotero 知识库与 Dash `.docset` 符号索引）。\n\n- **高频微工具、多格式代码格式化与互动式功能导览**：新增 CoreAudio 音频输入/输出设备秒切、自然语言多倒计时/秒表（空闲零唤醒）、SSH 主机与按需 Docker 容器运维、全屏彩带庆祝；新增 JSON/XML/HTML/Markdown/SQL/YAML/CSS 7 种代码格式化压缩与全能时间戳双向转换（`now`/`ts`/`ut`、全精度数字与日期反查）；新增 Raycast 风格互动式引导页与可随时唤起的 Liquid Glass「功能导览」窗口（支持一键试一试与原生 macOS App Intents）。\n\n- **安全、Apple HIG 无障碍与性能全面加固**：主面板 `⌘K` 支持原地内联设置别名/快捷键、AI Chat 支持任意消息分叉对话、剪贴板支持按来源应用空间管理；全面升级破坏性弹窗默认安全、共享玻璃 Reduce Transparency 降级、VoiceOver 与触觉反馈、防绕过权限与并发安全；根治关窗图形缓存滞留、剪贴板重绘与长图 OCR 路由性能瓶颈。\n\n### 构建与校验\n- 版本：`v0.1.28`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `9c0d4b70-09c6-4fd5-b6ee-1f66c091850c`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nfdda829af82d6346af8a83b40736316241f6c9b52a25d3885c48c7303e34774b  Flick-0.1.28.dmg\ncc1e29b778d524987851f71691d3a11ebf93cd7bf803db90898347d21146ee79  Flick-0.1.28.zip\ne66ff46a35ab2a1b8ca3b12359130d93142459cb86f3dca4dc20b6a897e33e1e  Flick-0.1.28.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.28.dmg",
+        "size": 42328699,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.28/Flick-0.1.28.dmg"
+      },
+      {
+        "name": "Flick-0.1.28.zip",
+        "size": 41743904,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.28/Flick-0.1.28.zip"
+      },
+      {
+        "name": "Flick-0.1.28.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.28/Flick-0.1.28.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.28/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.27",
     "name": "Flick v0.1.27",
     "prerelease": false,
@@ -605,57 +636,6 @@
         "name": "SHA256SUMS.txt",
         "size": 250,
         "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.8/SHA256SUMS.txt"
-      }
-    ]
-  },
-  {
-    "tag_name": "v0.1.7",
-    "name": "Flick v0.1.7",
-    "prerelease": false,
-    "draft": false,
-    "published_at": "2026-12-22T12:48:00Z",
-    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.7",
-    "body": "## Flick v0.1.7\n\n### 新增与改进\n- **Flick 多平台 Go CLI + 3 层分层 MCP Server（P94）**：\n  - 零 CGO 单一二进制，提供 `darwin/arm64`、`darwin/amd64`、`linux/amd64`、`windows/amd64` 压缩包与 `SHA256SUMS.txt`；\n  - 52 工具 / 24 子域单一事实源 Schema（含完整白名单 `settings` 基础设置域：`list`/`get`/`set`/`reset`/`export`/`import`），支持双轨输入（flags + `--json`/`@file`/`-`）、`--fields`、`--format toon|json|md|ndjson`、`--page-all`、`--dry-run`/`--confirm`/`--idempotency-key` 与 `--sanitize` `<untrusted_content>` 隔离；\n  - 3 层分层 stdio MCP Server（`flick mcp --mode meta|domains|full`）与 `<4 KB` 精简 `SKILL.md`。\n- **Flick.app 原生 Unix Domain Socket 控制面（P94）**：\n  - 监听 `~/Library/Application Support/com.reaweflow.launcher/bridge.sock`（目录 `0700`、socket `0600`、`LOCAL_PEERCRED` 同 UID 校验），提供 JSON-RPC 2.0 与 `events.subscribe` 实时 NDJSON 事件流；\n  - 完整暴露系统状态、白名单基础设置（标配 `dry_run` diff 预览）、剪贴板、应用、文件、书签、标签页、项目、Shell 历史、进程/端口安全管理、离线 OCR/翻译、Snippet、窗口与拖放架。\n- **检查更新双源防限流修复（P93）**：\n  - Flick 渠道优先请求静态清单 `raw.githubusercontent.com/reaweflow/flick-releases/main/releases.json`，免受 GitHub 匿名 60 次/小时限流影响，失败时自动回退至 GitHub Releases API 并通过 `os.Logger` 记录具体状态码或错误。\n\n### 签名与公证\n- Developer ID 签名（Hardened Runtime + Timestamp），Apple 公证 `Accepted` 并已完成 DMG/App 票据装订与 Ed25519 更新归档签名（`.zip.sig`）。",
-    "assets": [
-      {
-        "name": "Flick-0.1.7.dmg",
-        "size": 35844691,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/Flick-0.1.7.dmg"
-      },
-      {
-        "name": "Flick-0.1.7.zip",
-        "size": 35298251,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/Flick-0.1.7.zip"
-      },
-      {
-        "name": "Flick-0.1.7.zip.sig",
-        "size": 88,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/Flick-0.1.7.zip.sig"
-      },
-      {
-        "name": "flick-cli-0.1.7-darwin-amd64.tar.gz",
-        "size": 1865909,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/flick-cli-0.1.7-darwin-amd64.tar.gz"
-      },
-      {
-        "name": "flick-cli-0.1.7-darwin-arm64.tar.gz",
-        "size": 1704073,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/flick-cli-0.1.7-darwin-arm64.tar.gz"
-      },
-      {
-        "name": "flick-cli-0.1.7-linux-amd64.tar.gz",
-        "size": 1858225,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/flick-cli-0.1.7-linux-amd64.tar.gz"
-      },
-      {
-        "name": "flick-cli-0.1.7-windows-amd64.zip",
-        "size": 1911686,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/flick-cli-0.1.7-windows-amd64.zip"
-      },
-      {
-        "name": "SHA256SUMS.txt",
-        "size": 405,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.7/SHA256SUMS.txt"
       }
     ]
   }
