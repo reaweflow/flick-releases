@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.29",
+    "name": "Flick v0.1.29",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-28T07:25:16Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.29",
+    "body": "## Flick v0.1.29\n\n- **主面板智能路径直达与快速预览**：在主面板粘贴 `file://` 链接、绝对/家目录路径（含带引号或换行文本及剪贴板预填）时自动识别并在顶部呈现「本地路径」直达结果行；正确识别 `.app` 等应用包不再误钻入 `Contents/`；支持 `↵` 直接打开或启动、`⌘↵` 在 Finder 显示、`⌘T`/`⌘K` 在终端打开、`Tab` 钻入目录浏览，以及任意有效文件与目录的 `⌘Y`/`⌘K` 原生 Quick Look 快速预览；路径不存在时自动定位最近存在的父目录并支持一键直达或终端打开。\n\n- **升级后新功能指引浮窗**：升级到新版本首次启动时自动展示 Liquid Glass 风格「欢迎 / 新功能指引」融合窗，呈现本次更新亮点与精选「试一试」交互卡片；支持在浮窗底部或「设置 → 通用 → 更新」随时关闭自动弹出，也可随时从菜单栏重新打开查看。\n\n- **全局快捷键截图支持截取 Flick 自身窗口**：通过全局快捷键或 LeaderKey 触发截图、截图翻译或屏幕取字时，先冻结当前屏幕画面（完整保留可见的 Flick 窗口），展现选区遮罩后再静默隐藏自身窗口；从主面板搜索框回车执行仍保持先隐藏主面板再截取。\n\n### 构建与校验\n- 版本：`v0.1.29`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `07cb33bd-5c4e-4ebf-a815-13fbdd2be8fe`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nc4e55634376db8aacc4f08ff48e52a3aff66342014e32a718dc32735e66ef2d9  Flick-0.1.29.dmg\nc8eca9a948fdfd56a67eb928b3909296f4232a46a4275ffa55421a1694829efd  Flick-0.1.29.zip\n5223f635b550f14ca4f0ba0ecd19aa6aa46fe57079cb98d5ad0d4e0e28c5d824  Flick-0.1.29.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.29.dmg",
+        "size": 42402941,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.29/Flick-0.1.29.dmg"
+      },
+      {
+        "name": "Flick-0.1.29.zip",
+        "size": 41814239,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.29/Flick-0.1.29.zip"
+      },
+      {
+        "name": "Flick-0.1.29.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.29/Flick-0.1.29.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 253,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.29/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.28",
     "name": "Flick v0.1.28",
     "prerelease": false,
@@ -605,37 +636,6 @@
         "name": "SHA256SUMS.txt",
         "size": 655,
         "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/SHA256SUMS.txt"
-      }
-    ]
-  },
-  {
-    "tag_name": "v0.1.8",
-    "name": "Flick v0.1.8",
-    "prerelease": false,
-    "draft": false,
-    "published_at": "2026-12-22T13:21:42Z",
-    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.8",
-    "body": "## Flick v0.1.8\n\n### 修复与优化（P95）\n\n- **截屏取景光标闪烁修复（#12）**：融合两路修复优点——`CaptureOverlayView` 启用 `.cursorUpdate` 并重写 `cursorUpdate(with:)` / `resetCursorRects()`，新增 `CaptureOverlayCursor` / `resolveCursor` 区分交互子视图（工具栏保持箭头）与行内标注态；`CaptureOverlayWindow.sendEvent(_:)` 在指针事件后对账兜底（跳过 `.mouseExited` 防多屏互踩）；启动与弹出工具栏时同步刷新光标。\n- **并发与稳定性修复（#13）**：`RegexTesterWindow` 结构化 `@concurrent` 取消传播、`FinderMenuSettings` utility 队列串行写盘防乱序、`DevToolsService` 根切换代次保护、`StudioEditorModel` `teardown()` 释放壁纸缓存。\n- **Onboarding HapiGo 自动检测（#17）**：导入步骤自动调用 `HapiGoSettingsImporter.detectLocal()` 检测本机 HapiGo 数据，支持一键非阻塞导入。\n- **键盘监听独立线程 RunLoop**：`SnippetKeywordListener` 与 `ModifierTapMonitor` 迁移至独立 `.userInteractive` 线程 RunLoop，采用 `Mutex` FIFO 批投递、超时立即恢复、空关键词自动卸载及预小写滚动缓冲。\n- **本地开发测试开箱即用**：Debug 默认 ad-hoc 签名并参数化 `TINYCAST_TEST_HOST_NAME`，新增 `Scripts/fork/test.sh`（默认跳过重像素 `LongScreenshotAccuracyTests`，支持 `--full`）与 `Config/Local.xcconfig.example`；`MCPHTTPTransport`/`MCPOAuthHTTP` loopback 绕过系统代理。\n- **CLI 说明**：`cli/` 无源码改动，继续沿用 `v0.1.7` 多平台二进制（与 `0.1.8` App 完全兼容）。\n\n### 签名与公证\n\n- Developer ID Application 签名（Hardened Runtime + Timestamp），Apple 公证 Accepted（`7b6624de-c6de-4564-882a-b3f5f6f94a80`）\n- `Flick-0.1.8.zip` 附带 Ed25519 签名 `Flick-0.1.8.zip.sig` 与 `SHA256SUMS.txt`",
-    "assets": [
-      {
-        "name": "Flick-0.1.8.dmg",
-        "size": 35863122,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.8/Flick-0.1.8.dmg"
-      },
-      {
-        "name": "Flick-0.1.8.zip",
-        "size": 35321581,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.8/Flick-0.1.8.zip"
-      },
-      {
-        "name": "Flick-0.1.8.zip.sig",
-        "size": 88,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.8/Flick-0.1.8.zip.sig"
-      },
-      {
-        "name": "SHA256SUMS.txt",
-        "size": 250,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.8/SHA256SUMS.txt"
       }
     ]
   }
