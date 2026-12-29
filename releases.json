@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "v0.1.30-beta.1",
+    "name": "Flick v0.1.30-beta.1",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-29T16:24:22Z",
+    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.30-beta.1",
+    "body": "## Flick v0.1.30-beta.1\n\n### 更新内容\n- [FLP-362] fix(screenshot): 修复长截图滚动拼接失配、过快提示/回滚续接与自动滚动恢复\n- [FLP-309] feat(ui,ux,launcher): 多版本文件排序、空态带词新建、截图直通 AI、取色高反差框与命令 ⌘R/180ms HUD/思考强度快捷键 (P184)\n- [FLP-308] feat(ai): 本机 Skills 自动发现与系统提示词确定性注入 (P183)\n- [FLP-310] chore(ci,qa): 测试期 Keychain 零弹窗内存隔离、并发/动效/文案新门禁与 Postmortem 热点 Diff 路由 (P185)\n- [FLP-307] feat(ai,mcp): 四通道 Tool Call 自愈、MCP 延迟按需加载与长等待卡死检测 (P182)\n- [FLP-240] fix(clipboard): 占位图并存真图时改读 TIFF，纯图片富文本不再记空白文字(P180)\n- chore(ci): 接入 Xcode 27.2 CAS 编译缓存与动态核数推导\n- [FLP-240] fix(clipboard): 从飞书复制图片时不再多出 1×1 空白记录 (P180)\n\n### 构建与校验\n- 版本：`v0.1.30-beta.1`（macOS Apple Silicon / arm64）\n- 签名与公证：Developer ID Application 签名，Apple 公证 ID `344f7596-240a-4de8-882c-e534e36f45f5`（`Accepted`），已装订票据；更新包附 Ed25519 签名。\n\n### 校验和（SHA-256）\n```text\nf6762d3830747bf2b782aea192cd16190a64d8f74a4c7cb1f709c850bb1f4f39  Flick-0.1.30-beta.1.dmg\n348a56ba71d87f325dbac1e508ff8fb76dc977c83c112477016f32f8d48aee72  Flick-0.1.30-beta.1.zip\n7e8b5bc8afb93a7e32dbe34e426afb663710e159c6a92b8d4a138d5156414ec6  Flick-0.1.30-beta.1.zip.sig\n```",
+    "assets": [
+      {
+        "name": "Flick-0.1.30-beta.1.dmg",
+        "size": 42578069,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.30-beta.1/Flick-0.1.30-beta.1.dmg"
+      },
+      {
+        "name": "Flick-0.1.30-beta.1.zip",
+        "size": 41988175,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.30-beta.1/Flick-0.1.30-beta.1.zip"
+      },
+      {
+        "name": "Flick-0.1.30-beta.1.zip.sig",
+        "size": 88,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.30-beta.1/Flick-0.1.30-beta.1.zip.sig"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 274,
+        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.30-beta.1/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.29",
     "name": "Flick v0.1.29",
     "prerelease": false,
@@ -585,57 +616,6 @@
         "name": "SHA256SUMS.txt",
         "size": 253,
         "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.10/SHA256SUMS.txt"
-      }
-    ]
-  },
-  {
-    "tag_name": "v0.1.9",
-    "name": "Flick v0.1.9",
-    "prerelease": false,
-    "draft": false,
-    "published_at": "2026-12-22T14:11:26Z",
-    "html_url": "https://github.com/reaweflow/flick-releases/releases/tag/v0.1.9",
-    "body": "## Flick v0.1.9\n\n本版本合入 #32 全面巡检报告的 Batch A 与 Batch B 修复（`patches.md` **P96**），涵盖 UDS Bridge/CLI 安全加固、本地回环代理绕过、中文 IME 与光标修复、省电优化与并发可靠性提升。\n\n### 安全与稳定性（Bridge / Go CLI / 文档）\n- **FlickBridgeServer**：事件推送改为独立串行写队列 + 每订阅者有界队列（满/超时踢除慢订阅端，严禁在 MainActor 同步写 FD）；增加并发连接/订阅上限（32/16）、`SO_SNDTIMEO`/`SO_RCVTIMEO`、`heartbeatMs` 非零下限 1000 ms、`acceptLoop` 错误退避；保护非默认已存在父目录权限并在 `unlink` 前探测活跃监听。\n- **FlickBridgeRouter**：`process.kill` 使用 `Int32(exactly:)` 校验防止大 PID 溢出崩溃；`UserDefaults` 监听仅响应白名单快照变化并加 200 ms 防抖。\n- **Go CLI `guard` / `localexec` / `ipc`**：移除 `SanitizeUntrustedContent` 对伪造外层 `<untrusted_content>` 标签的短路绕过并转义大小写无关开闭标签；`execProcessKill` 强制反查真实 OS 进程名校验；修复 `execPortList` `break` 仅跳出 `switch` 导致 `limit` 失效；`execFilesSearch` 单文件错不再 `SkipDir`；`execShellHistory` 尾部 4 MB 限读并扩展秘钥正则；`ipc` 增加 `SetDeadline`、4 MB 行上限与 `SubscribeEventsContext` 取消。\n- **隐私脱敏**：脱敏 `docs/fork/roadmap.md:65` 中个人 Apple Development 邮箱与 Team ID。\n\n### 代理、IME、光标与泄漏修复\n- **回环代理绕过**：`AIEndpointPolicy` 补判 `[::1]` 并统一提供 `makeEphemeralSession(for:)`，覆盖 `AIModelDiscoveryService`、`HTTPAIProvider`、`TranslationHTTP`、`ImageGenerationService`。\n- **IME 组合态保护**：`PalettePanel` Emacs 方向键映射、`RecordingCoordinator` 与 `CaptureCountdown` 本地 `Esc` 监听补判 `isInputMethodComposing`。\n- **光标与白帧**：`NoteTextView` 与 `AnnotationCanvasNSView` 补齐 `cursorUpdate(with:)`，缓存对角缩放 `NSCursor`、`mouseUp` 复位并按脏矩形重绘选中动画；`AnnotationToolbar` 移除切工具强设箭头；`PinnedScreenshotContentView` 设 `layerContentsRedrawPolicy = .never`。\n- **资源泄漏**：`RecordingResultPanel.windowWillClose` 补移 `escMonitor`。\n\n### 省电、帧率与并发可靠性\n- `DevProcesses` 后台预计算拼音索引并缓存最近查询；`ClipboardStore` 消除双重 12 ms 搜索预算并缓存 `pinnedItems`；`ClipboardManager` 睡眠/锁屏暂停轮询并串行化图片编码写盘。\n- `SnippetKeywordListener` 与 `ModifierTapMonitor` 健康/空载态自动退订 1 s `HealthTicker`，接入睡眠/锁屏与 Darwin 通知恢复。\n- `ShelfDragMonitor` 子开关短路；`FileSystemWatcher` 移除 `kFSEventStreamCreateFlagNoDefer`。\n- 并发护栏：`StudioExporter.AudioPipe` 锁 + `queue.sync`、`StudioCameraRecorder` 等 `didFinishRecordingTo` 后停流、`CameraSession` 串行队列 + 代数校验、`ScreenTextCoordinator` progress token、`TranslationCoordinator.applyHistory` 轮转 `currentRunID`、`StudioController.open` 代数取消、`RecordingCoordinator` `.starting` 阶段。\n\n### 验证与资产\n- Swift 单元测试：3928 tests / 249 suites 全绿；Go `vet` / `test -race` 全绿；4 平台零 CGO Go CLI 已同步重编。\n- 公证提交 ID：`689227f5-d2cc-4690-bd10-3657f7709410`（Accepted），已装订票据并通过 `spctl` 与 Ed25519 `.zip.sig` 验签。",
-    "assets": [
-      {
-        "name": "Flick-0.1.9.dmg",
-        "size": 35885650,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/Flick-0.1.9.dmg"
-      },
-      {
-        "name": "Flick-0.1.9.zip",
-        "size": 35346647,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/Flick-0.1.9.zip"
-      },
-      {
-        "name": "Flick-0.1.9.zip.sig",
-        "size": 88,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/Flick-0.1.9.zip.sig"
-      },
-      {
-        "name": "flick-cli-0.1.9-darwin-amd64.tar.gz",
-        "size": 1869870,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/flick-cli-0.1.9-darwin-amd64.tar.gz"
-      },
-      {
-        "name": "flick-cli-0.1.9-darwin-arm64.tar.gz",
-        "size": 1707840,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/flick-cli-0.1.9-darwin-arm64.tar.gz"
-      },
-      {
-        "name": "flick-cli-0.1.9-linux-amd64.tar.gz",
-        "size": 1862415,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/flick-cli-0.1.9-linux-amd64.tar.gz"
-      },
-      {
-        "name": "flick-cli-0.1.9-windows-amd64.zip",
-        "size": 1913755,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/flick-cli-0.1.9-windows-amd64.zip"
-      },
-      {
-        "name": "SHA256SUMS.txt",
-        "size": 655,
-        "browser_download_url": "https://github.com/reaweflow/flick-releases/releases/download/v0.1.9/SHA256SUMS.txt"
       }
     ]
   }
